@@ -1,0 +1,34 @@
+- Tasks need `title`, `description`, `state`, `reason`, list of notes, ability to have sub-tasks, and a (hidden) sort order
+- `state` and `reason`
+  - `state` is either `pending`, `in progress`, or `closed`
+  - `reason` can be customized by the user
+  - Different values of `state` should have different available options for `reason`
+    - Pre-defined values of `reason`:
+      - For `pending`:
+        - `new`
+        - `re-plan`
+        - `interrupted`
+      - For `in progress`:
+        - `actively working`
+      - For `closed`:
+        - `completed`
+        - `canceled`
+- Notes
+  - Notes can be attached to tasks
+  - The **most recent** note should appear in the overview
+  - Notes might have an indication for the amount of time spent working
+  - Notes have a date
+    - The overview should highlight tasks which have not been updated recently
+- Subtasks
+  - A task can have any number of subtasks under it
+  - Subtasks can be nested arbitrarily deep
+- Overview screen
+  - The overview screen should be divided into three columns representing the three `state`s
+  - User can drag a task between the columns to change the task's `state`
+  - User can drag a task up/down within the column to help prioritize
+  - Each task should show its `title`, `reason`, and the number of subtasks
+  - Clicking on the number of subtasks reveals an entire new overview for those subtasks, nested within the parent task
+  - There should be some way to view the most recent note from the overview
+    - Always?
+    - `+` icon?
+    - only when subtasks are visible?
